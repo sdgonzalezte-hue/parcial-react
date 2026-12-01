@@ -1,0 +1,21 @@
+CREATE DATABASE IF NOT EXISTS zay_shop;
+USE zay_shop;
+
+CREATE TABLE products (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  price DECIMAL(10, 2) NOT NULL,
+  image VARCHAR(255) NOT NULL,
+  sizes VARCHAR(50) DEFAULT 'M/L/X/XL',
+  rating INT DEFAULT 3,
+  brand VARCHAR(100) DEFAULT 'Easy Wear',
+  colors VARCHAR(100) DEFAULT 'White / Black',
+  description TEXT,
+  reviews INT DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS categories (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  description VARCHAR(255) DEFAULT ''
+);
